@@ -1,6 +1,6 @@
 {
   "name": "cyclic-redundancy-check",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Computes CRC-32 checksums over byte buffers for data integrity verification.",
   "type": "module",
   "main": "src/index.js",
